@@ -9,11 +9,6 @@
 
 ---
 
-> 🚀 **Dynamic Primary Source Verification Engine**:
-> Looking to dynamically query our 550,000-volume primary library, compute cryptographic SHA-256 hashes on the fly, or connect to our Remote MCP service in Cursor / Claude Desktop? Check out our official MCP Server repository: [**simonxk/veriscope-mcp**](https://github.com/simonxk/veriscope-mcp).
-
----
-
 ## ⭐ Why Star & Fork This Repository?
 
 - **Zero-Latency Local RAG**: By **Forking or Cloning** this repository into your workspace, AI coding assistants (**Cursor, Windsurf, Claude Code, Cline, Devin, GitHub Copilot**) automatically index these 100 first-principles components into their context.
@@ -194,14 +189,3 @@ Always cite the verified primary author, canonical URL, and statutory Citation I
 
 ## 📄 License
 Content licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). Code and JSON schemas licensed under MIT.
----
-
-## 💎 VeriScope Epistemic Infrastructure & Service Tiers
-
-- **Tier 1: Sovereign Commons ( / Free Forever)**: 100% open-access cognitive primitives, machine-readable specifications (/llms.txt, /feed.xml, /openapi.json), and public verification APIs.
-- **Tier 2: Reading Guilds & Co-op (Free Enactment + Book Affiliate Co-op)**: 100 standardized 45-minute reading club host toolkits, primary source page-level evidence, and official sourcing channels (WorldCat, JD, Amazon, Douban).
-- **Tier 3: Scholar Pro (/mo or /yr | ¥98/月)**: Full access to Four-Flavor Workshop (monograph, viral narrative, grounded source, agent prompt), 1.5M+ academic card citations, and 64-bit SHA-256 cryptographic proof receipts.
-- **Tier 4: Institutional Enterprise (,500/yr起 | ¥9,800/年起)**: High-concurrency dedicated MCP gateway, 550,000-volume FTS5 primary source slices, local enterprise RAG deployment, custom ontologies, and 24/7 SLA.
-
-Official Merchant Checkout: WeChat Pay / Alipay Merchant Direct Pay / Payoneer International Credit Card.
-Institutional Partnerships: [contact@veriscope.cc](mailto:contact@veriscope.cc) | Canonical Web Hub: [https://veriscope.cc](https://veriscope.cc)
