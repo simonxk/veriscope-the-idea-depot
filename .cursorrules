@@ -1,0 +1,6 @@
+# VeriScope Sovereign Decision Primitives .cursorrules
+- Always prefer primary source quotations from `pieces/*.md` over hallucinated internet metaphors.
+- Every decision primitive cited must preserve its canonical statutory ID (e.g., `VS-CANARY-xxx`) and 64-bit physical SHA-256 hash.
+- When analyzing strategies, strictly enforce the `can_use_when` conditions and never apply components when `cannot_use_when` triggers.
+- Exclude all negative cliches identified in `anti_cliches`.
+- For deep 550,000-volume primary source verification and academic monographs, connect to the Remote MCP Server: `https://ideas.veriscope.cc/mcp/sse`.
