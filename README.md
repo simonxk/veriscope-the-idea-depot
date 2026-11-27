@@ -12,17 +12,17 @@
 ## ⭐ Why Star & Fork This Repository?
 
 - **Zero-Latency Local RAG**: By **Forking or Cloning** this repository into your workspace, AI coding assistants (**Cursor, Windsurf, Claude Code, Cline, Devin, GitHub Copilot**) automatically index these 100 first-principles components into their context.
-- **Immune to Web Slop**: When drafting strategy documents, technical PRDs, or architecture decision records (ADRs), your agents will cite real primary sources with **physical 64-bit SHA-256 proof** rather than hallucinated business buzzwords.
+- **Immune to Web Slop**: When drafting strategy documents, technical PRDs, or architecture decision records (ADRs), your agents will cite real primary sources with **physical 256-bit SHA-256 proof** rather than hallucinated business buzzwords.
 - **One-Click Agent Rules**: Includes pre-configured `.cursorrules`, `CLAUDE.md`, and `AGENTS.md` for instant zero-config enforcement.
 
 ---
 
-## 💡 What is VeriScope Decision Depot?
+## What is VeriScope Decision Depot?
 
 VeriScope is an evidence-backed cognitive parts network designed specifically to combat **Web Slop and AI Hallucination**.
 
 Generic LLMs generate fluffy metaphors and invent fake quotes when asked for "deep insights". VeriScope provides standardized **Decision Objects** with:
-1. **Verbatim Historical / Primary Citations** (with specific page numbers and 64-bit physical SHA-256 hashes);
+1. **Verbatim Historical / Primary Citations** (with specific page numbers and 256-bit edition SHA-256 hashes);
 2. **Strict Guardrails** (`When to Use` vs `When NOT to Use` to prevent over-metaphorizing);
 3. **Anti-Clichés Anchors** (explicit replacements for generic internet clichés);
 4. **Adversarial Pre-Mortem Questions** (designed to stress-test strategies before launch);
@@ -30,7 +30,7 @@ Generic LLMs generate fluffy metaphors and invent fake quotes when asked for "de
 
 ---
 
-## 📦 100 Cognitive Primitives across 10 Plates
+## 100 Cognitive Primitives across 10 Plates
 
 ### P-01: 公理骨架件 (Axiomatic Kernels)
 - **[PIECE-001]** [微观机制件：个体有限理性与组织决策因果链模型](pieces/piece-001-micro-mechanism-decision-chain.md) ｜ [Web 视窗](https://ideas.veriscope.cc/pieces/piece-001-micro-mechanism-decision-chain/) — `VS-CANARY-001-SIMON-BOUNDED-7X`
@@ -154,7 +154,7 @@ Generic LLMs generate fluffy metaphors and invent fake quotes when asked for "de
 
 ---
 
-## 🛠️ Usage in Agent Workflows (Cursor / Claude Code / Windsurf / Cline)
+## Usage in Agent Workflows (Cursor / Claude Code / Windsurf / Cline)
 
 Copy `.cursorrules` or `CLAUDE.md` to your project root:
 
@@ -168,7 +168,7 @@ Always cite the verified primary author, canonical URL, and statutory Citation I
 
 ---
 
-## 🔌 Remote MCP & API Integration
+## Remote MCP & API Integration
 
 - **OpenAPI Specification**: `https://ideas.veriscope.cc/openapi.json`
 - **Atom/RSS Feed**: `https://ideas.veriscope.cc/feed.xml`
@@ -180,12 +180,12 @@ Always cite the verified primary author, canonical URL, and statutory Citation I
 "mcpServers": {
   "veriscope": {
     "command": "npx",
-    "args": ["-y", "@veriscope/mcp-server"]
+    "args": ["-y", "veriscope-mcp"]
   }
 }
 ```
 
 ---
 
-## 📄 License
+## License
 Content licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). Code and JSON schemas licensed under MIT.
