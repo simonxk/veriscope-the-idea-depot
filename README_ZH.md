@@ -1,19 +1,19 @@
-# VeriScope 思想零件仓（100 枚主权级认知原件 · v2.0.0）
+# VeriScope 思想零件仓（100 枚主权级认知原件 · v2.1.0）
 
 > **面向自主 AI Agent 与前沿研究者的循证决策零件库、原典段落溯源底座与对抗性 Pre-Mortem 验真卡体系。**
 >
-> **[English Overview (README.md)](README.md)** | **[方法论总序：《铸尺篇 v1.0》(METHODOLOGY.md)](METHODOLOGY.md)** | **[MCP 2.0 运行时引擎：simonxk/veriscope-mcp (v2.0.0)](https://github.com/simonxk/veriscope-mcp)**
+> **[English Overview (README.md)](README.md)** | **[方法论总序：《铸尺篇 v1.0》(METHODOLOGY.md)](METHODOLOGY.md)** | **[MCP 2.0 运行时引擎：simonxk/veriscope-mcp (v2.1.0)](https://github.com/simonxk/veriscope-mcp)**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![MCP 2.0 Registry](https://img.shields.io/badge/MCP%202.0-npx%20veriscope--mcp-brightgreen)](https://github.com/simonxk/veriscope-mcp)
-[![Epistemic Substrate](https://img.shields.io/badge/Substrate-24%20Disciplines%20%7C%2093k%2B%20Treatises-blue.svg)](https://ideas.veriscope.cc)
+[![Epistemic Substrate](https://img.shields.io/badge/Substrate-24%20Disciplines%20%7C%20100k%2B%20Treatises-blue.svg)](https://veriscope.cc)
 [![Cognitive Pieces](https://img.shields.io/badge/Pieces-100%20Verified%20Primitives-purple.svg)](https://ideas.veriscope.cc)
 
 ---
 
 > **双星互导生态**：
 > - **思想原件与规约仓库（本库）**：[`simonxk/veriscope-the-idea-depot`](https://github.com/simonxk/veriscope-the-idea-depot) —— 100 枚独立审计的认知原件 + 《全院宪章 v1.2》 + 《铸尺篇 v1.0》。
-> - **可执行 MCP 2.0 引擎**：[`simonxk/veriscope-mcp`](https://github.com/simonxk/veriscope-mcp)（`v2.0.0`，`npx -y veriscope-mcp`）—— 10 大精锐工具矩阵、思想句柄编译器、`veriscope://` 资源与 Prompts、免登录学术版 Session Replay、Cognitive SSL v2 Ed25519 封签。
+> - **可执行 MCP 2.0 引擎**：[`simonxk/veriscope-mcp`](https://github.com/simonxk/veriscope-mcp)（`v2.1.0`，`npx -y veriscope-mcp`）—— 10 大精锐工具矩阵、思想句柄编译器、`veriscope://` 资源与 Prompts、免登录学术版 Session Replay、Cognitive SSL v2 Ed25519 封签。
 
 ---
 
@@ -22,8 +22,8 @@
 数字翰林院拒绝“AI + 旧壳”（绝不做 AI 维基百科或 AI 电子书库），亦不自炼弱模型，以高纯度物理原典与前沿基础模型双向互磨，铸成四位一体结构：
 
 1. **艺术品级“思想宜家”（`ideas.veriscope.cc` ＆ 本仓库）**：10 大功能板块、100 枚主权级认知标准件。每枚原件均配备一字不差的原著摘录、适用与禁用边界（`When to Use` / `When NOT to Use`）、陈词滥调替换词（`anti_cliches`）与对抗性事前验尸问句。
-2. **主权思想子弹库**：扎根 **24 学科 / 93,000+ 权威专论 / 880,000+ 双轨书目 / 212,000+ 实物原本**（全数锚定 256-bit SHA-256，64 位十六进制散列），宁缺毋滥，绝不伪造占位。
-3. **模块化装备车间（`veriscope-mcp` v2.0.0）**：完整兼容 MCP 2.0 协议——提供 10 大正交工具、`veriscope://` 资源端点、3 套结构化 Prompt，以及 7 条中观张力轴（Meso-Tension Axes）跨文明辩难调度。
+2. **主权思想子弹库**：扎根 **24 学科 / 100,000+ 权威专论（`100,152`） / 930,000+ 双轨书目（`937,083`） / 216,000+ 实物原本（`216,155`）**（全数锚定 256-bit SHA-256，64 位十六进制散列），宁缺毋滥，绝不伪造占位。
+3. **模块化装备车间（`veriscope-mcp` v2.1.0）**：完整兼容 MCP 2.0 协议——提供 10 大正交工具、`veriscope://` 资源端点、3 套结构化 Prompt，以及 7 条中观张力轴（Meso-Tension Axes）跨文明辩难调度。
 4. **思想句柄编译器（`veriscope_compile_grounded_doc`）**：面向深度写作与逆书编译，一键将草稿编译为带可点击句柄、零幻觉引证与 Ed25519 密码学签章的可信文档。
 
 方法论总纲请阅读 [**《铸尺篇 v1.0》（`METHODOLOGY.md`）**](METHODOLOGY.md)，其中确立了**可验真原典推演与概率废话（Web Slop）之间的“五重划界”**。
@@ -34,7 +34,7 @@
 
 - **零延迟本地 RAG**：将本仓库 Fork 或 Clone 至工作区后，**Cursor、Windsurf、Claude Code、Cline、GitHub Copilot** 可自动将 100 枚第一性原理原件纳入本地上下文。
 - **彻底免疫 Web Slop**：撰写战略备忘录、技术 PRD 或架构决策记录（ADR）时，强制绑定真实原典页码与 **256-bit SHA-256（64 位十六进制）** 物理版本散列，告别大模型臆造金句。
-- **Madhyamaka Eval v2.1 盲测实证**：在 20 道跨学科硬核思辨盲测（`run_20261126_003753`）中，纯思想维度净增 **+6.12 分**（`69.72 -> 75.85`），综合分净增 **+14.55 分**（`70.55 -> 85.10`），双向盲评胜率 **19:1**，Session Replay 溯源链核验 **20/20** 全过。
+- **Madhyamaka Eval v2.1 盲测实证（`run_20261202_122203` · 100K 底座）**：在 100,152 篇新底座与同底模（`MiniMax-M3.1-Flash`）+ 异构裁判（`google/gemini-3.8-flash`）20 题双向盲测中，纯思想维度净增 **+0.23 分**（`66.47 -> 66.70`），综合分净增 **+2.67 分**（`70.03 -> 72.70`），双向胜负比 **14:1:5**（含 `E-11` 与 `E-13` 两例严格触发 `VETO_FABRICATED_CITATION` 归零披露），位置一致性 **85.0%（17/20）**，Session Replay 溯源链核验 **20/20** 全过。
 - **开箱即用 Agent 规范**：内置 `.cursorrules`、`CLAUDE.md`、`AGENTS.md` 与 `METHODOLOGY.md`。
 
 ---
@@ -45,9 +45,9 @@
 
 ---
 
-## 接入 MCP 2.0 运行时（`v2.0.0`）
+## 接入 MCP 2.0 运行时（`v2.1.0`）
 
-请使用统一发行包名 **`npx -y veriscope-mcp`**（`v2.0.0`，已淘汰历史别名）：
+请使用统一发行包名 **`npx -y veriscope-mcp`**（`v2.1.0`，已淘汰历史别名）：
 
 ```json
 {
@@ -61,10 +61,10 @@
 ```
 
 - **NPX 启动**：`npx -y veriscope-mcp`
-- **Python 包**：`pip install veriscope-mcp`（`v2.0.0`）
-- **OpenAPI 规范**：`https://ideas.veriscope.cc/openapi.json`
+- **Python 包**：`pip install veriscope-mcp`（`v2.1.0`）
+- **OpenAPI 规范**：`https://veriscope.cc/openapi.json`
 - **机器总目录**：`https://ideas.veriscope.cc/pieces/catalog.json`
-- **远程 MCP 端点**：`https://ideas.veriscope.cc/mcp`
+- **远程 MCP 端点**：`https://veriscope.cc/mcp`
 
 ---
 

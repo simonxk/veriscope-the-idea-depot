@@ -1,7 +1,7 @@
 # Methodology: Casting the Rule (v1.0)
 ## 方法论总序：《铸尺篇》—— 数字翰林院学术底座与思想编译器之“五重划界”
 
-> Paired with [`README.md`](README.md) · [`README_ZH.md`](README_ZH.md) · MCP 2.0 Runtime: [`simonxk/veriscope-mcp`](https://github.com/simonxk/veriscope-mcp) (`v2.0.0` · `npx -y veriscope-mcp`)
+> Paired with [`README.md`](README.md) · [`README_ZH.md`](README_ZH.md) · MCP 2.0 Runtime: [`simonxk/veriscope-mcp`](https://github.com/simonxk/veriscope-mcp) (`v2.1.0` · `npx -y veriscope-mcp`)
 
 ---
 

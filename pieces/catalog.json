@@ -1,7 +1,7 @@
 {
   "$schema": "https://veriscope.cc/schemas/cognitive-piece-catalog-v1.json",
   "catalog_name": "VeriScope The Idea Depot (100 Cognitive Pieces)",
-  "version": "1.1.0",
+  "version": "2.1.0",
   "build_date": "2026-11-10",
   "total_pieces": 100,
   "plates": {
@@ -18,8 +18,8 @@
   },
   "base_url": "https://ideas.veriscope.cc",
   "mcp_server": {
-    "endpoint": "https://ideas.veriscope.cc/mcp/sse",
-    "transport": "sse",
+    "endpoint": "https://veriscope.cc/mcp",
+    "transport": "streamable-http",
     "description": "VeriScope Sovereign Forensics & Sovereign Academic Evidence Engine"
   },
   "pieces": [
@@ -5204,7 +5204,7 @@
           "可信验真"
         ]
       },
-      "core_verdict": "翰林院思想标准件加工厂最高质量法典：历经 V1 至 V7 整整七道严酷法医级门禁 100% 满贯通关的终身合格证——① V1 骨架完整门（15 必填字段 0 缺失）；② V2 格式合规门（Slug/ID/PlateID 格式 100% 咬合 Schema）；③ V3 证据真实门（64 位物理 SHA-256 离线重算一致）；④ V4 零假绿门（无占位符、无伪名言、无模板拼接）；⑤ V5 语境自洽门（防断章反题共存检测通过）；⑥ V6 零废话门（彻底剔除赋能闭环等 AI 低熵词）；⑦ V7 密码主权门（Ed25519 签名与 WebCrypto 校验通过）。唯有同时点亮七盏绿灯的标准件，方有资格加盖‘思想标准件终审通关印（PIECE-100 Compliance Master Seal）’，作为人类严肃思想的纯净积木正式陈列上架！",
+      "core_verdict": "翰林院思想标准件加工厂最高质量法典：历经 V1 至 V7 整整七道严酷法医级门禁 100% 满贯通关的终身合格证——① V1 骨架完整门（15 必填字段 0 缺失）；② V2 格式合规门（Slug/ID/PlateID 格式 100% 咬合 Schema）；③ V3 证据真实门（256 位物理 SHA-256 离线重算一致）；④ V4 零假绿门（无占位符、无伪名言、无模板拼接）；⑤ V5 语境自洽门（防断章反题共存检测通过）；⑥ V6 零废话门（彻底剔除赋能闭环等 AI 低熵词）；⑦ V7 密码主权门（Ed25519 签名与 WebCrypto 校验通过）。唯有同时点亮七盏绿灯的标准件，方有资格加盖‘思想标准件终审通关印（PIECE-100 Compliance Master Seal）’，作为人类严肃思想的纯净积木正式陈列上架！",
       "anti_cliches": [
         "为了赶工期放任个别字段存在占位符或假数据的偷跑与假绿欺诈行径",
         "把质量检查仅仅当做‘代码能跑通就算合格’的拙劣工程态度",
