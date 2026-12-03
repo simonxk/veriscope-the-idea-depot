@@ -1,7 +1,7 @@
 {
   "$schema": "https://veriscope.cc/schemas/cognitive-piece-catalog-v1.json",
   "catalog_name": "VeriScope The Idea Depot (100 Cognitive Pieces)",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "build_date": "2026-11-10",
   "total_pieces": 100,
   "plates": {
