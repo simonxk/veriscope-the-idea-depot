@@ -1,8 +1,8 @@
-# VeriScope 思想零件仓（100 枚主权级认知原件 · v2.3.0）
+# VeriScope 思想零件仓（100 枚主权级认知原件 · v3.0.0）
 
-> **面向自主 AI Agent 与前沿研究者的循证决策零件库、原典段落溯源底座与对抗性 Pre-Mortem 验真卡体系。**
+> **面向自主 AI Agent 与前沿研究者的循证决策零件库、原典段落溯源底座、离线信任容器（`.veriproof.json`）与对抗性 Pre-Mortem 验真卡体系。**
 >
-> **[English Overview (README.md)](README.md)** | **[方法论总序：《铸尺篇 v1.0》(METHODOLOGY.md)](METHODOLOGY.md)** | **[MCP 2.0 运行时引擎：simonxk/veriscope-mcp (v2.3.0)](https://github.com/simonxk/veriscope-mcp)**
+> **[English Overview (README.md)](README.md)** | **[方法论总序：《铸尺篇 v1.0》(METHODOLOGY.md)](METHODOLOGY.md)** | **[MCP 2.0 运行时引擎：simonxk/veriscope-mcp (v3.0.0)](https://github.com/simonxk/veriscope-mcp)**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![MCP 2.0 Registry](https://img.shields.io/badge/MCP%202.0-npx%20veriscope--mcp-brightgreen)](https://github.com/simonxk/veriscope-mcp)
@@ -13,7 +13,7 @@
 
 > **双星互导生态**：
 > - **思想原件与规约仓库（本库）**：[`simonxk/veriscope-the-idea-depot`](https://github.com/simonxk/veriscope-the-idea-depot) —— 100 枚独立审计的认知原件 + 《全院宪章 v1.2》 + 《铸尺篇 v1.0》。
-> - **可执行 MCP 2.0 引擎**：[`simonxk/veriscope-mcp`](https://github.com/simonxk/veriscope-mcp)（`v2.3.0`，`npx -y veriscope-mcp`）—— 12 大全表面工具（含 `ConceptComparator` 概念保真比对器与人文版 `Audit.lean` 三态 OWRV）、思想句柄编译器、`veriscope://` 资源与 Prompts、免登录学术版 Session Replay、Cognitive SSL v2 Ed25519 封签。
+> - **可执行 MCP 2.0 引擎与离线验真器**：[`simonxk/veriscope-mcp`](https://github.com/simonxk/veriscope-mcp)（`v3.0.0`，`npx -y veriscope-mcp` / `npx -y -p veriscope-mcp@3.0.0 veriscope-verify`）—— 12 大全表面工具（远端默认 3 工具前门）、`ConceptComparator` 概念保真比对器、人文版 `Audit.lean` 三态 OWRV、思想句柄编译器、`.veriproof.json` 离线加密证明包与钉死官方根公钥的零依赖 `veriscope-verify` CLI。
 
 ---
 
@@ -23,8 +23,8 @@
 
 1. **艺术品级“思想宜家”（`ideas.veriscope.cc` ＆ 本仓库）**：10 大功能板块、100 枚主权级认知标准件。每枚原件均配备一字不差的原著摘录、适用与禁用边界（`When to Use` / `When NOT to Use`）、陈词滥调替换词（`anti_cliches`）与对抗性事前验尸问句。
 2. **主权思想子弹库**：扎根 **24 学科（全科 `>= 2,500`） / 101,074 篇权威专论 / 943,097 条双轨书目 / 218,890 部实物原本**（`50,817` 唯一 256-bit SHA-256 散列、`1,728` 善本古籍），宁缺毋滥，绝不伪造占位。
-3. **模块化装备车间（`veriscope-mcp` v2.3.0）**：完整兼容 MCP 2.0 协议——提供 12 大全表面正交工具（含 0-Token 概念保真比对器与人文版 `Audit.lean`）、`veriscope://` 资源端点、3 套结构化 Prompt，以及 7 条中观张力轴跨文明辩难调度。
-4. **思想句柄编译器（`veriscope_compile_grounded_doc`）**：面向深度写作与逆书编译，一键将草稿编译为带可点击句柄、零幻觉引证与 Ed25519 密码学签章的可信文档。
+3. **模块化装备车间（`veriscope-mcp` v3.0.0）**：完整兼容 MCP 2.0 协议——提供 12 大全表面正交工具（含 0-Token 概念保真比对器与人文版 `Audit.lean`）、`veriscope://` 资源端点、3 套结构化 Prompt，以及 7 条中观张力轴跨文明辩难调度。
+4. **思想句柄编译器与离线信任容器（`veriscope_compile_doc` + `veriscope-verify`）**：一键将草稿编译为带可点击句柄、零幻觉引证、RFC 8785 JCS + Ed25519 整包封签的 `.veriproof.json`（`veriproof/3.0`），支持外部第三方零数据库、零网络通过 `veriscope-verify` CLI 秒级独立复算验真。
 
 方法论总纲请阅读 [**《铸尺篇 v1.0》（`METHODOLOGY.md`）**](METHODOLOGY.md)，其中确立了**可验真原典推演与概率废话（Web Slop）之间的“五重划界”**。
 
@@ -45,9 +45,9 @@
 
 ---
 
-## 接入 MCP 2.0 运行时（`v2.3.0`）
+## 接入 MCP 2.0 运行时与离线验真器（`v3.0.0`）
 
-请使用统一发行包名 **`npx -y veriscope-mcp`**（`v2.3.0`，已淘汰历史别名）：
+请使用统一发行包名 **`npx -y veriscope-mcp`**（`v3.0.0`，已淘汰历史别名）：
 
 ```json
 {
@@ -60,8 +60,9 @@
 }
 ```
 
+- **一键断网离线验真（`veriscope-verify`）**：`npx -y -p veriscope-mcp@3.0.0 veriscope-verify <bundle.veriproof.json> --json`（退出码 `0` PASS / `1` 完整性或 §11 失败 / `2` 策略门槛未达标 / `3` `UNPINNED_SELF_SIGNED_KEY` 防自签欺骗；23 篇野生往返实测：生成 `17.54 ms` / Python `12.49 ms` / Node.js `3.17 ms`）
 - **NPX 启动**：`npx -y veriscope-mcp`
-- **Python 包**：`pip install veriscope-mcp`（`v2.3.0`）
+- **Python 包**：`pip install veriscope-mcp`（`v3.0.0`）
 - **OpenAPI 规范**：`https://veriscope.cc/openapi.json`
 - **机器总目录**：`https://ideas.veriscope.cc/pieces/catalog.json`
 - **远程 MCP 端点**：`https://veriscope.cc/mcp`

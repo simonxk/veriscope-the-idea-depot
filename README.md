@@ -173,7 +173,8 @@ Always cite the verified primary author, canonical URL, and statutory Citation I
 - **OpenAPI Specification**: `https://ideas.veriscope.cc/openapi.json`
 - **Atom/RSS Feed**: `https://ideas.veriscope.cc/feed.xml`
 - **Machine Master Catalog**: `https://ideas.veriscope.cc/pieces/catalog.json`
-- **Remote MCP Endpoint**: `https://ideas.veriscope.cc/mcp`
+- **Remote MCP Endpoint**: `https://veriscope.cc/mcp` (default 3-tool frontdoor; full 12-tool local stdio via `veriscope-mcp@3.0.0`)
+- **Zero-Dependency Offline Proof Verifier (`v3.0.0`)**: `npx -y -p veriscope-mcp@3.0.0 veriscope-verify <bundle.veriproof.json> --json` (pinned official Ed25519 root key; exit codes `0` PASS / `1` integrity or Sec11 fail / `2` policy fail / `3` `UNPINNED_SELF_SIGNED_KEY`)
 
 ```json
 // claude_desktop_config.json
